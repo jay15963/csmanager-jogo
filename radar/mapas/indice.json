@@ -1,0 +1,15 @@
+{
+  "versao": 1,
+  "mapas": [
+    {
+      "slug": "mirage",
+      "nome": "Mirage",
+      "estado": "no-jogo"
+    },
+    {
+      "slug": "dust2",
+      "nome": "Dust II",
+      "estado": "em-revisao"
+    }
+  ]
+}
